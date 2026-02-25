@@ -20,3 +20,11 @@ C:\Users\tarde.cetafest\Documents\fase2\obj\Debug\net9.0\projeto2fase2.sourcelin
 C:\Users\tarde.cetafest\Documents\fase2\obj\Debug\net9.0\projeto2fase2.dll
 C:\Users\tarde.cetafest\Documents\fase2\obj\Debug\net9.0\refint\projeto2fase2.dll
 C:\Users\tarde.cetafest\Documents\fase2\obj\Debug\net9.0\projeto2fase2.pdb
+C:\Users\tarde.cetafest\Documents\try\fase3\obj\Debug\net9.0\projeto2fase2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\Documents\try\fase3\obj\Debug\net9.0\projeto2fase2.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\Documents\try\fase3\obj\Debug\net9.0\projeto2fase2.AssemblyInfo.cs
+C:\Users\tarde.cetafest\Documents\try\fase3\obj\Debug\net9.0\projeto2fase2.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\Documents\try\fase3\obj\Debug\net9.0\projeto2fase2.sourcelink.json
+C:\Users\tarde.cetafest\Documents\try\fase3\obj\Debug\net9.0\projeto2fase2.dll
+C:\Users\tarde.cetafest\Documents\try\fase3\obj\Debug\net9.0\refint\projeto2fase2.dll
+C:\Users\tarde.cetafest\Documents\try\fase3\obj\Debug\net9.0\projeto2fase2.pdb

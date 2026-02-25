@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("projeto2fase2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef5a296bc8da9a326c44d5438bfe4e2eba5ae502")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65576c3a100a77f03ce7b79d2ab282fcc658b572")]
 [assembly: System.Reflection.AssemblyProductAttribute("projeto2fase2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("projeto2fase2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

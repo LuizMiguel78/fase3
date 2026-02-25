@@ -6,9 +6,10 @@ using System.Threading.Tasks;
 
 namespace projeto2fase2
 {
-    public class Transacao
+    public abstract class Transacao
     {
-        private decimal _valor { get; set; }
+        protected decimal _valor { get; set; }
+
         public decimal valor {
             get { return _valor; } set
             {
@@ -23,7 +24,7 @@ namespace projeto2fase2
         public string contaOrigem{ get; set; }
         public string contaDestino{ get; set; }
 
-        public virtual bool Validar()
+        public abstract bool Validar()
         {
             return _valor > 0;
         }
